@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakty - Samuel Nestrojil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="o-mne.html">O mně</a></li>
+            <li><a href="kontakty.html" class="active">Kontakty</a></li>
+        </ul>
+    </nav>
+
+    <main class="slide-two" id="kontakty-sekce">
+        <div class="content-container">
+            
+            <div class="left-col">
+                <h2>Spojte se se mnou</h2>
+                <p>Máte zájem o spolupráci, sponzoring, nebo se jen chcete na něco zeptat? Neváhejte mě kontaktovat pomocí formuláře nebo napřímo přes níže uvedené údaje.</p>
+                
+                <ul style="list-style-type: none; padding-left: 0; margin-top: 20px;">
+                    <li style="margin-bottom: 10px;"><strong>E-mail:</strong> <a href="mailto:samuel.nestrojil@gmail.cz">samuel.nestrojil@gmail.cz</a></li>
+                    <li style="margin-bottom: 10px;"><strong>Telefon:</strong> +420 124 734 444</li>
+                    <li style="margin-bottom: 10px;"><strong>Klub:</strong> Judo Orel Židlochovice </li>
+                </ul>
+                
+                <h3 style="margin-top: 30px;">Sociální sítě</h3>
+                <ul>
+                    <li><a href="#" target="_blank">Instagram</a></li>
+                </ul>
+            </div>
+
+            <div class="right-col">
+                <h2>Napište mi zprávu</h2>
+                <form action="#" method="POST" class="contact-form">
+                    <div style="margin-bottom: 15px;">
+                        <label for="jmeno">Vaše jméno:</label><br>
+                        <input type="text" id="jmeno" name="jmeno" required style="width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label for="email">Váš e-mail:</label><br>
+                        <input type="email" id="email" name="email" required style="width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label for="zprava">Zpráva:</label><br>
+                        <textarea id="zprava" name="zprava" rows="6" required style="width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box;"></textarea>
+                    </div>
+                    <button type="submit" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #333; color: #fff; border: none; font-weight: bold;">
+                        Odeslat zprávu
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

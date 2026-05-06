@@ -1,0 +1,260 @@
+/* Základní nastavení */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden; /* Zamezí scrollování na hlavní stránce */
+}
+
+/* Pozadí s logem */
+.hero-section {
+    height: 100vh;
+    width: 100%;
+    background-image: url('image_3a8796.png'); /* Ujisti se, že soubor má tento název */
+    background-size: contain; /* Logo se přizpůsobí obrazovce a nebude oříznuté */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #ffffff; /* Bílé okolí loga */
+    position: relative;
+}
+
+/* Text v levém dolním rohu */
+.identity {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    line-height: 1.2;
+}
+
+.identity h1 {
+    font-size: 3rem;
+    color: #000000;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.identity p {
+    font-size: 1.8rem;
+    color: #444444; /* Lehce světlejší černá */
+    margin: 0;
+    font-weight: 400;
+}
+
+/* Jednoduché menu */
+nav {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 20px;
+    z-index: 10;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d32f2f; /* Judo červená při najetí */
+}
+
+.active {
+    border-bottom: 2px solid #000;
+}
+/* --- DRUHÝ SLIDE --- */
+
+/* Odstraníme overflow: hidden u body z minula, abychom mohli scrollovat dolů */
+body, html {
+    overflow-y: auto; 
+    scroll-behavior: smooth; /* Plynulé scrollování */
+}
+
+.slide-two {
+    min-height: 100vh;
+    width: 100%;
+    /* Zesvětlení obrázku pomocí vrstvení: lineární gradient (bílá s 85% průhledností) + obrázek */
+    background: linear-gradient(rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0.85)), url('image_447f8a.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center; /* Vycentruje obsah vertikálně */
+    justify-content: center;
+    padding: 50px 0;
+    box-sizing: border-box;
+}
+
+/* Kontejner pro rozložení sloupců */
+.content-container {
+    display: flex;
+    width: 90%;
+    max-width: 1400px;
+    gap: 8%; /* Tímto se vytvoří prázdný prostor uprostřed */
+    justify-content: space-between;
+}
+
+/* Levý hlavní sloupec */
+.left-col {
+    flex: 1;
+    color: #111;
+}
+
+.left-col h2 {
+    font-size: 2.5rem;
+    margin-top: 0;
+    color: #000;
+    border-bottom: 3px solid #d32f2f; /* Malý červený detail pro design */
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.left-col p, .left-col li {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.left-col ul {
+    padding-left: 20px;
+}
+
+.left-col li {
+    margin-bottom: 15px;
+}
+
+/* Pravý hlavní sloupec a jeho vnitřní rozložení */
+.right-col {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.weight-wrapper {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    background-color: rgba(0, 0, 0, 0.05); /* Lehké zvýraznění bloku s váhami */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Menší sloupce pro MU18 a WU18 */
+.weight-col {
+    flex: 1;
+}
+
+.weight-col h3 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    color: #d32f2f;
+    text-align: center;
+}
+
+.weight-col ul {
+    list-style: none; /* Odstraní odrážky */
+    padding: 0;
+    text-align: center;
+}
+
+.weight-col li {
+    font-size: 1.2rem;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    font-weight: 500;
+}
+
+.weight-col li:last-child {
+    border-bottom: none;
+}
+/* --- STRÁNKA O MNĚ --- */
+
+.page-about {
+    /* Fotka na pozadí - nezapomeň přejmenovat podle své fotky z mobilu */
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('fotka_z_mobilu.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center; /* Vycentrování na výšku */
+    justify-content: center; /* Vycentrování na šířku */
+}
+
+/* Rozložení sloupců */
+.about-layout {
+    display: flex;
+    justify-content: space-evenly; /* Rozhodí sloupce rovnoměrně s prostorem uprostřed */
+    width: 100%;
+    max-width: 1400px;
+}
+
+/* Jednotlivé sloupce */
+.about-col {
+    width: 33%; /* Třetina šířky stránky */
+    color: #ffffff; /* Bílý text, aby byl na fotce vidět */
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8); /* Tmavý stín za textem pro perfektní čitelnost */
+}
+
+/* Nadpisy v novém layoutu */
+.about-col h1, .about-col h2, .about-col h3 {
+    color: #ffffff;
+    text-transform: uppercase;
+    margin-top: 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+}
+
+.about-col h1 {
+    font-size: 3.5rem;
+    border-bottom: 3px solid #d32f2f;
+    display: inline-block;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.about-col h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.about-col h3 {
+    font-size: 1.4rem;
+    margin-top: 25px;
+    color: #ff4d4d; /* Světlejší červená pro lepší viditelnost na tmavém pozadí */
+}
+
+/* Ostatní text ve sloupcích */
+.about-col p, .about-col li {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.about-col ul {
+    padding-left: 20px;
+}
+
+.about-col li {
+    margin-bottom: 10px;
+}
+
+.injury-note {
+    font-style: italic;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+/* Úprava aktivního odkazu v menu */
+nav a.active {
+    color: #d32f2f;
+    border-bottom: 2px solid #d32f2f;
+}
